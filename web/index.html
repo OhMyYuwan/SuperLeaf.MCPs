@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SuperLeaf MCPs</title>
+    <meta
+      name="description"
+      content="SuperLeaf MCP catalog: verified MCP presets, startup configs, risk posture, and golden tests for Native Agents."
+    />
+    <link rel="stylesheet" href="./styles.css?v=1" />
+  </head>
+  <body data-repo-url="https://github.com/OhMyYuwan/SuperLeaf.MCPs">
+    <div class="progress" aria-hidden="true">
+      <span id="reading-progress"></span>
+    </div>
+
+    <header class="topbar">
+      <a class="brand" href="./index.html" aria-label="SuperLeaf MCPs 首页">
+        <span class="brand-mark">M</span>
+        <span>
+          <strong>SuperLeaf MCPs</strong>
+          <small>catalog + verification</small>
+        </span>
+      </a>
+      <nav class="topnav" aria-label="项目链接">
+        <a data-repo-link href="#" target="_blank" rel="noreferrer">
+          <img class="github-mark" src="https://github.githubassets.com/favicons/favicon.svg" alt="" />
+          <span>GitHub</span>
+        </a>
+        <a data-content-link="README.md" href="./README.md">README</a>
+        <a data-content-link="docs/adding-mcp.md" href="./docs/adding-mcp.md">提交 MCP</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Native Agent Tooling</p>
+          <h1 id="hero-title">MCP 适配目录，不是前端硬编码清单。</h1>
+          <p>
+            用数据化 preset 描述 MCP 的启动方式、风险、工具策略和验收标准。
+            SuperLeaf Native Agent 只消费这个目录，不为单个 MCP 写特殊分支。
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#catalog">查看 MCP 市场</a>
+            <a class="secondary-action" href="#docs">维护文档</a>
+          </div>
+        </div>
+        <section class="hero-panel" aria-label="Catalog summary">
+          <div class="signal-grid">
+            <div>
+              <span class="signal-value" data-stat="presets">--</span>
+              <span class="signal-label">MCP presets</span>
+            </div>
+            <div>
+              <span class="signal-value" data-stat="verified">--</span>
+              <span class="signal-label">verified</span>
+            </div>
+            <div>
+              <span class="signal-value" data-stat="recommended">--</span>
+              <span class="signal-label">recommended</span>
+            </div>
+            <div>
+              <span class="signal-value" data-stat="categories">--</span>
+              <span class="signal-label">categories</span>
+            </div>
+          </div>
+          <div class="repo-stats" aria-label="GitHub statistics">
+            <a data-repo-link="stargazers" href="#" target="_blank" rel="noreferrer">
+              <strong data-github-stat="stars">--</strong>
+              <span>Stars</span>
+            </a>
+            <a data-repo-link="forks" href="#" target="_blank" rel="noreferrer">
+              <strong data-github-stat="forks">--</strong>
+              <span>Forks</span>
+            </a>
+            <a data-repo-link="graphs/contributors" href="#" target="_blank" rel="noreferrer">
+              <strong data-github-stat="contributors">--</strong>
+              <span>Contributors</span>
+            </a>
+          </div>
+        </section>
+      </section>
+
+      <section class="section" id="catalog" aria-labelledby="catalog-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Catalog</p>
+            <h2 id="catalog-title">MCP 市场条目</h2>
+          </div>
+          <label class="search-box">
+            <span>搜索 MCP</span>
+            <input id="catalog-search" type="search" placeholder="owner、名称、能力、风险、验证等级" />
+          </label>
+        </div>
+        <div class="filter-row" id="category-filters" aria-label="分类筛选"></div>
+        <div class="catalog-grid" id="catalog-grid">
+          <div class="loading-card">正在读取 catalog.json...</div>
+        </div>
+      </section>
+
+      <section class="section docs-section" id="docs" aria-labelledby="docs-title">
+        <aside class="docs-nav">
+          <p class="eyebrow">Docs</p>
+          <h2 id="docs-title">维护手册</h2>
+          <div class="doc-list" id="doc-list"></div>
+        </aside>
+        <article class="article" id="doc-reader" aria-live="polite">
+          <h2>正在加载文档...</h2>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>SuperLeaf MCPs</span>
+      <a href="https://github.com/OhMyYuwan" target="_blank" rel="noreferrer">YuwanLab</a>
+      <a href="mailto:Yuw4n0@gmail.com">Yuw4n0@gmail.com</a>
+    </footer>
+
+    <script src="./app.js?v=1"></script>
+  </body>
+</html>
